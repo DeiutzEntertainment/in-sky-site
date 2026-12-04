@@ -245,7 +245,7 @@
   <p class="note"><strong>We are in open beta.</strong> Bugs can show up anywhere on the server. Players who joined early have already helped us find and fix bugs. If you find one, please report it at <a href="https://feedback.in-sky.eu">feedback.in-sky.eu</a>.</p>
 
   <p>Join the community on Discord: <a href="https://discord.in-sky.eu">discord.in-sky.eu</a></p>
-  <p>Latest update: <a href="/updates/1.1.3.0-beta/">1.1.3.0 – island ranks, trusted players and permissions</a>. See <a href="/updates/">all updates</a>.</p>
+  <p>Latest update: <a href="/updates/1.1.4.0-beta/">1.1.4.0 – island settings</a>. See <a href="/updates/">all updates</a>.</p>
 </header>
 
 <section id="features">
@@ -270,10 +270,20 @@
   <p>Owners and co-owners can ban players from their island and send visitors away. They can also change what each rank is allowed to do with <code>/is permissions</code>.</p>
 
   <h3>Island protection</h3>
-  <p>Each island has its own protection settings. During the beta, every island uses the same defaults:</p>
+  <p>Each island has its own protection settings. New islands start with these defaults. Owners and co-owners can change them with <code>/is settings</code>:</p>
   <ul>
-    <li><strong>Off:</strong> fire spread, fire burning blocks, creeper explosions and TNT explosions.</li>
-    <li><strong>On:</strong> PVP, mob spawning, leaf decay and lighting fires.</li>
+    <li><strong>Fire spread</strong> – fire spreads to nearby blocks. Default: off.</li>
+    <li><strong>PVP</strong> – players can hurt each other. Default: on.</li>
+    <li><strong>PVE</strong> – players can hurt mobs. Default: on.</li>
+    <li><strong>Block burn</strong> – fire destroys blocks. Default: off.</li>
+    <li><strong>Leaf decay</strong> – leaves decay. Default: on.</li>
+    <li><strong>Creeper explosions</strong> – creeper explosions destroy blocks. Default: off.</li>
+    <li><strong>TNT explosions</strong> – TNT and TNT minecart explosions destroy blocks. Default: off.</li>
+    <li><strong>Other explosions</strong> – wither, end crystal, fireball and other explosions destroy blocks. Default: on.</li>
+    <li><strong>Mob spawning</strong> – mobs spawn naturally. Default: on.</li>
+    <li><strong>Ignite</strong> – blocks can be set on fire. Default: on.</li>
+    <li><strong>Difficulty</strong> – Peaceful, Easy, Normal or Hard. Default: Normal.</li>
+    <li><strong>Time</strong> – normal time, always day or always night. Default: normal time.</li>
   </ul>
   <p>PVP is on, so other players on your island can hurt you. If you don't want to fight, say so – please respect players who don't want to.</p>
   <p>Keep-inventory is on. You keep your items and XP when you die.</p>
@@ -358,6 +368,7 @@
     <dt>/is trust · /is untrust &lt;player&gt;</dt><dd>Let a player build on your island, or remove that.</dd>
     <dt>/is setrank &lt;player&gt; &lt;member|co_owner&gt;</dt><dd>Change a team member's rank.</dd>
     <dt>/is permissions</dt><dd>Choose which rank can do what on your island (menu). Also <code>/is permissions set</code>, <code>reset</code> and <code>list</code>.</dd>
+    <dt>/is settings</dt><dd>Open the island settings menu: PvE, explosions, difficulty and time of day (owner and co-owner by default). 12 settings in total.</dd>
     <dt>/is kick · /is leave</dt><dd>Remove a team member, or leave a team.</dd>
     <dt>/is ban · /is unban · /is banlist</dt><dd>Ban players from your island and manage the list.</dd>
     <dt>/is expel &lt;player&gt;</dt><dd>Send a visitor off your island.</dd>
